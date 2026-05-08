@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score × Tresmontes — 2026</title>
+  <link rel="icon" type="image/png" href="assets/Logos e Isotipos/Isotipo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; height: 100%; }
+    body {
+      background: #080808;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 32px;
+    }
+    .landing {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 32px;
+      max-width: 540px;
+      text-align: center;
+    }
+    .landing-logo {
+      width: min(420px, 60vw);
+      filter: drop-shadow(0 0 30px rgba(244,255,0,0.18));
+    }
+    .landing-eyebrow {
+      font-size: 13px;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: #AAAAAA;
+      font-weight: 600;
+    }
+    .landing-eyebrow .accent { color: #F4FF00; }
+    .landing-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: #F4FF00;
+      color: #080808;
+      padding: 16px 40px;
+      border-radius: 8px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-size: 14px;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .landing-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(244,255,0,0.25);
+    }
+    .landing-cta svg { width: 16px; height: 16px; }
+    @media (max-width: 768px) {
+      .landing { gap: 24px; }
+      .landing-logo { width: 240px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="landing">
+    <img src="assets/Logos e Isotipos/Logo SCORE Extendido (sin fondo).png" alt="Score Energy Drink" class="landing-logo">
+    <p class="landing-eyebrow"><span class="accent">Tresmontes</span> · Resultados &amp; Proyección 2026</p>
+    <a href="brands/score-tresmontes/" class="landing-cta">
+      Iniciar presentación
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12"/>
+        <polyline points="12 5 19 12 12 19"/>
+      </svg>
+    </a>
+  </main>
+</body>
+</html>

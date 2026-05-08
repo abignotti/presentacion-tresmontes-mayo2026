@@ -1,0 +1,174 @@
+/* =====================================================
+   SCORE — Base reset, vars, layout y UI de navegación
+   ===================================================== */
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+img { max-width: 100%; display: block; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+:root {
+  --bg: #080808;
+  --surface: #111111;
+  --border: rgba(255, 255, 255, 0.06);
+  --accent: #F4FF00;
+  --text: #FFFFFF;
+  --text-muted: #AAAAAA;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow: hidden;
+}
+
+.font-display { font-family: 'Bebas Neue', cursive; letter-spacing: 0.02em; line-height: 1; }
+.font-body    { font-family: 'Inter', sans-serif; }
+
+.accent { color: var(--accent); }
+.muted  { color: var(--text-muted); }
+
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+
+/* === Layout principal === */
+#presentation {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 80px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.slide.active {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  z-index: 1;
+}
+
+/* === Títulos genéricos === */
+.slide-title {
+  font-size: clamp(36px, 5vw, 60px);
+  color: var(--text);
+  text-align: center;
+  margin: 0;
+}
+.slide-subtitle {
+  font-size: clamp(14px, 1.6vw, 18px);
+  color: var(--text-muted);
+  text-align: center;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin: 12px 0 0;
+}
+
+/* === Fuente / source de datos === */
+.slide-source {
+  position: absolute;
+  bottom: 24px;
+  right: 90px;
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+/* === UI persistente === */
+#progress-bar {
+  position: fixed;
+  top: 0; left: 0;
+  height: 3px;
+  width: 0%;
+  background: var(--accent);
+  z-index: 1000;
+  transition: width 0.35s ease;
+  box-shadow: 0 0 12px rgba(244,255,0,0.4);
+}
+
+#slide-counter {
+  position: fixed;
+  bottom: 22px;
+  right: 28px;
+  font-family: 'Bebas Neue', cursive;
+  font-size: 14px;
+  letter-spacing: 0.22em;
+  color: var(--text-muted);
+  z-index: 100;
+}
+
+#nav-prev, #nav-next {
+  position: fixed;
+  bottom: 20px;
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.04);
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+#nav-prev:hover, #nav-next:hover {
+  background: rgba(244,255,0,0.08);
+  color: var(--accent);
+  border-color: rgba(244,255,0,0.3);
+  transform: translateY(-1px);
+}
+#nav-prev { left: 20px; }
+#nav-next { left: 70px; }
+#nav-prev svg, #nav-next svg { width: 18px; height: 18px; }
+
+#click-prev, #click-next {
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  z-index: 50;
+  cursor: pointer;
+}
+#click-prev { left: 0; width: 30vw; }
+#click-next { right: 0; width: 70vw; }
+
+#global-logo {
+  position: fixed;
+  top: 22px;
+  left: 28px;
+  width: 36px;
+  height: 36px;
+  opacity: 0.85;
+  z-index: 100;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .slide { padding: 48px 20px 70px; }
+  .slide-source { right: 20px; bottom: 58px; }
+  #global-logo { width: 28px; height: 28px; top: 16px; left: 16px; }
+  #slide-counter { bottom: 18px; right: 18px; }
+  #nav-prev, #nav-next { bottom: 14px; }
+}

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Score × Tresmontes — Resultados & Proyección 2026</title>
+  <link rel="icon" type="image/png" href="../../assets/Logos e Isotipos/Isotipo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../../shared/css/base.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+  <!-- UI persistente -->
+  <img id="global-logo" src="../../assets/Logos e Isotipos/Isotipo.png" alt="">
+  <div id="progress-bar"></div>
+  <div id="slide-counter">1 / 6</div>
+
+  <button id="nav-prev" aria-label="Anterior">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="15 18 9 12 15 6"/>
+    </svg>
+  </button>
+  <button id="nav-next" aria-label="Siguiente">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="9 18 15 12 9 6"/>
+    </svg>
+  </button>
+  <div id="click-prev" aria-hidden="true"></div>
+  <div id="click-next" aria-hidden="true"></div>
+
+  <main id="presentation">
+
+    <!-- ============================================================
+         SLIDE 1 — HERO
+         ============================================================ -->
+    <section class="slide slide-hero" id="slide-1">
+      <div class="hero-bg" style="background-image: url('../../assets/Etiquetas Hero/etiqueta-Gorilla-473-1000x1000 HERO.jpg')"></div>
+      <div class="hero-content">
+        <img
+          src="../../assets/Logos e Isotipos/Logo SCORE Original (sin fondo).png"
+          alt="Score Energy Drink"
+          class="hero-logo"
+          id="hero-logo">
+        <p class="hero-tag" id="hero-tag">Energy Drink</p>
+        <h1 class="hero-year font-display" id="hero-year">2026</h1>
+        <p class="hero-subtitle" id="hero-subtitle">Resultados &amp; Proyección</p>
+        <div class="hero-partner" id="hero-partner">
+          <span class="partner-logo-text">Tresmontes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SLIDE 2 — RESUMEN YTD vs AA (KPIs agregados)
+         ============================================================ -->
+    <section class="slide slide-kpis" id="slide-2">
+      <h2 class="slide-title font-display" id="kpis-title">Resultados YTD 2026 vs 2025</h2>
+      <p class="slide-subtitle" id="kpis-subtitle">Acumulado Enero — Abril</p>
+
+      <div class="kpi-stage" id="kpi-stage">
+
+        <div class="kpi-card kpi-pos">
+          <span class="kpi-eyebrow">Volumen</span>
+          <div class="kpi-value-row">
+            <span class="kpi-prefix font-display">+</span>
+            <span class="kpi-value font-display" data-count="170">0</span>
+            <span class="kpi-suffix font-display">%</span>
+          </div>
+          <p class="kpi-label"><strong>1.461.393</strong> unidades<br><span class="muted">vs 541.081 en 2025</span></p>
+        </div>
+
+        <div class="kpi-card kpi-pos">
+          <span class="kpi-eyebrow">Facturación</span>
+          <div class="kpi-value-row">
+            <span class="kpi-prefix font-display">+</span>
+            <span class="kpi-value font-display" data-count="142">0</span>
+            <span class="kpi-suffix font-display">%</span>
+          </div>
+          <p class="kpi-label"><strong>$1.220MM</strong><br><span class="muted">vs $503MM en 2025</span></p>
+        </div>
+
+        <div class="kpi-card kpi-pos">
+          <span class="kpi-eyebrow">Utilidad</span>
+          <div class="kpi-value-row">
+            <span class="kpi-prefix font-display">+</span>
+            <span class="kpi-value font-display" data-count="81">0</span>
+            <span class="kpi-suffix font-display">%</span>
+          </div>
+          <p class="kpi-label"><strong>$284MM</strong><br><span class="muted">vs $157MM en 2025</span></p>
+        </div>
+
+        <div class="kpi-card kpi-neg">
+          <span class="kpi-eyebrow">Margen</span>
+          <div class="kpi-value-row">
+            <span class="kpi-prefix font-display">−</span>
+            <span class="kpi-value font-display" data-count="7.9" data-decimal="1">0,0</span>
+            <span class="kpi-suffix font-display">pp</span>
+          </div>
+          <p class="kpi-label"><strong>23,3%</strong><br><span class="muted">vs 31,2% en 2025</span></p>
+        </div>
+
+      </div>
+
+      <div class="kpis-insight" id="kpis-insight">
+        <span class="kpis-insight-eyebrow">Lectura</span>
+        <p>El volumen se multiplicó por 2,7, pero el margen cede ~8 pp por una baja en el precio promedio.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SLIDE 3 — EVOLUCIÓN MENSUAL (gráfico de barras agrupadas)
+         ============================================================ -->
+    <section class="slide slide-evolucion" id="slide-3">
+      <h2 class="slide-title font-display" id="evol-title">Evolución mensual</h2>
+      <p class="slide-subtitle" id="evol-subtitle">Unidades por mes · 2025 vs 2026</p>
+
+      <div class="evol-chart" id="evol-chart">
+
+        <div class="evol-group">
+          <div class="evol-bars">
+            <div class="evol-bar evol-bar-2025" data-units="153379">
+              <span class="evol-bar-value font-display">153K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+            <div class="evol-bar evol-bar-2026" data-units="294303">
+              <span class="evol-bar-value font-display">294K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+          </div>
+          <div class="evol-label">
+            <span class="evol-month">Ene</span>
+            <span class="evol-margins"><span class="evol-m-25">31,2%</span> → <span class="evol-m-26">22,6%</span></span>
+          </div>
+        </div>
+
+        <div class="evol-group">
+          <div class="evol-bars">
+            <div class="evol-bar evol-bar-2025" data-units="127551">
+              <span class="evol-bar-value font-display">128K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+            <div class="evol-bar evol-bar-2026" data-units="334322">
+              <span class="evol-bar-value font-display">334K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+          </div>
+          <div class="evol-label">
+            <span class="evol-month">Feb</span>
+            <span class="evol-margins"><span class="evol-m-25">31,2%</span> → <span class="evol-m-26">22,9%</span></span>
+          </div>
+        </div>
+
+        <div class="evol-group">
+          <div class="evol-bars">
+            <div class="evol-bar evol-bar-2025" data-units="135640">
+              <span class="evol-bar-value font-display">136K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+            <div class="evol-bar evol-bar-2026" data-units="459459">
+              <span class="evol-bar-value font-display">459K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+          </div>
+          <div class="evol-label">
+            <span class="evol-month">Mar</span>
+            <span class="evol-margins"><span class="evol-m-25">31,2%</span> → <span class="evol-m-26">22,9%</span></span>
+          </div>
+        </div>
+
+        <div class="evol-group">
+          <div class="evol-bars">
+            <div class="evol-bar evol-bar-2025" data-units="124511">
+              <span class="evol-bar-value font-display">125K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+            <div class="evol-bar evol-bar-2026" data-units="373309">
+              <span class="evol-bar-value font-display">373K</span>
+              <div class="evol-bar-fill"></div>
+            </div>
+          </div>
+          <div class="evol-label">
+            <span class="evol-month">Abr</span>
+            <span class="evol-margins"><span class="evol-m-25">31,2%</span> → <span class="evol-m-26">24,7%</span></span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="evol-legend" id="evol-legend">
+        <span class="evol-legend-item"><span class="evol-dot evol-dot-2025"></span>2025</span>
+        <span class="evol-legend-item"><span class="evol-dot evol-dot-2026"></span>2026</span>
+        <span class="evol-legend-sep"></span>
+        <span class="evol-legend-note">Margen baja del orden de los <strong>31%</strong> al <strong>23%</strong> con un volumen ~3× mayor.</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SLIDE 4 — OPORTUNIDADES: POSICIONAMIENTO
+         Cadena Tresmontes → Sala → Consumidor + objetivos
+         ============================================================ -->
+    <section class="slide slide-posicionamiento" id="slide-4">
+      <h2 class="slide-title font-display" id="pos-title">Oportunidades: Posicionamiento</h2>
+      <p class="slide-subtitle" id="pos-subtitle">De Tresmontes a la góndola, hasta el consumidor final</p>
+
+      <div class="pos-flow" id="pos-flow">
+
+        <div class="pos-node" id="pos-node-1">
+          <div class="pos-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="6" width="13" height="11" rx="1"/>
+              <path d="M14 9h4l3 3v5h-7"/>
+              <circle cx="6" cy="18" r="2"/>
+              <circle cx="17" cy="18" r="2"/>
+            </svg>
+          </div>
+          <span class="pos-eyebrow">Tresmontes</span>
+          <span class="pos-stat-label">Costo TMLUC</span>
+          <span class="pos-stat-value font-display">$660</span>
+          <span class="pos-stat-foot">aporte $10</span>
+          <div class="pos-margin"><span>Margen sugerido</span><strong class="font-display">22%</strong></div>
+        </div>
+
+        <div class="pos-arrow" id="pos-arrow-1">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="13 6 19 12 13 18"/>
+          </svg>
+        </div>
+
+        <div class="pos-node" id="pos-node-2">
+          <div class="pos-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l1.5-5h15L21 9"/>
+              <path d="M3 9v11h18V9"/>
+              <path d="M3 9c0 1.5 1.3 2.5 3 2.5S9 10.5 9 9c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5c0 1.5 1.3 2.5 3 2.5s3-1 3-2.5"/>
+              <rect x="9" y="13" width="6" height="7"/>
+            </svg>
+          </div>
+          <span class="pos-eyebrow">Sala</span>
+          <span class="pos-stat-label">Precio sugerido</span>
+          <span class="pos-stat-value font-display">$860</span>
+          <span class="pos-stat-foot">&nbsp;</span>
+          <div class="pos-margin"><span>Margen sugerido</span><strong class="font-display">51%</strong></div>
+        </div>
+
+        <div class="pos-arrow" id="pos-arrow-2">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="13 6 19 12 13 18"/>
+          </svg>
+        </div>
+
+        <div class="pos-node" id="pos-node-3">
+          <div class="pos-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="4"/>
+              <path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/>
+            </svg>
+          </div>
+          <span class="pos-eyebrow">Consumidor</span>
+          <span class="pos-stat-label">Precio sugerido</span>
+          <span class="pos-stat-value font-display">$1.300</span>
+          <span class="pos-stat-foot">&nbsp;</span>
+          <div class="pos-margin pos-margin-empty">&nbsp;</div>
+        </div>
+
+      </div>
+
+      <div class="pos-objectives" id="pos-objectives">
+        <span class="pos-obj-eyebrow">Objetivos</span>
+        <ul class="pos-obj-list">
+          <li><span class="pos-obj-num font-display">01</span><span>No bajar volúmenes</span></li>
+          <li><span class="pos-obj-num font-display">02</span><span>Margen sano</span></li>
+          <li><span class="pos-obj-num font-display">03</span><span>Competitividad en el mercado</span></li>
+          <li><span class="pos-obj-num font-display">04</span><span>Maximizar la venta · negocio de volumen</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SLIDE 5 — PROYECCIÓN YTG: Caso 1 vs Caso 2
+         ============================================================ -->
+    <section class="slide slide-proyeccion" id="slide-5">
+      <h2 class="slide-title font-display" id="proy-title">Proyección YTG</h2>
+      <p class="slide-subtitle" id="proy-subtitle">Dos escenarios · 2026</p>
+
+      <div class="proy-grid">
+
+        <div class="proy-card proy-volumen" id="proy-card-1">
+          <span class="proy-card-eyebrow">Caso 1</span>
+          <h3 class="proy-card-title font-display">Volumen</h3>
+          <div class="proy-stats">
+            <div class="proy-stat">
+              <span class="proy-stat-label">Unidades</span>
+              <span class="proy-stat-value font-display" data-count="2358000">0</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">PP</span>
+              <span class="proy-stat-value font-display">$860</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">Facturación</span>
+              <span class="proy-stat-value font-display">$2.027.880.000</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">Utilidad</span>
+              <span class="proy-stat-value font-display">$518.760.000</span>
+            </div>
+            <div class="proy-stat proy-stat-highlight">
+              <span class="proy-stat-label">Margen</span>
+              <span class="proy-stat-value font-display"><span class="proy-margin-num" data-count="23.3" data-decimal="1">0,0</span>%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="proy-card proy-margen" id="proy-card-2">
+          <span class="proy-card-eyebrow">Caso 2</span>
+          <h3 class="proy-card-title font-display">Margen</h3>
+          <div class="proy-stats">
+            <div class="proy-stat">
+              <span class="proy-stat-label">Unidades</span>
+              <span class="proy-stat-value font-display" data-count="1072000">0</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">PP</span>
+              <span class="proy-stat-value font-display">$960</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">Facturación</span>
+              <span class="proy-stat-value font-display">$1.029.120.000</span>
+            </div>
+            <div class="proy-stat">
+              <span class="proy-stat-label">Utilidad</span>
+              <span class="proy-stat-value font-display">$343.040.000</span>
+            </div>
+            <div class="proy-stat proy-stat-highlight">
+              <span class="proy-stat-label">Margen</span>
+              <span class="proy-stat-value font-display"><span class="proy-margin-num" data-count="33.3" data-decimal="1">0,0</span>%</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="proy-tradeoff" id="proy-tradeoff">
+        <span class="proy-tradeoff-eyebrow">Trade-off</span>
+        <p>Caso 1 maximiza volumen y facturación; Caso 2 maximiza margen pero reduce unidades a la mitad.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SLIDE 6 — CIERRE (variante lite)
+         ============================================================ -->
+    <section class="slide slide-cierre" id="slide-6">
+      <div class="cierre-content">
+        <img
+          src="../../assets/Logos e Isotipos/Logo SCORE Original (sin fondo).png"
+          alt="Score Energy Drink"
+          class="cierre-logo"
+          id="cierre-logo">
+        <h2 class="cierre-phrase font-display" id="cierre-phrase">Score × Tresmontes.<br>Cada venta cuenta.</h2>
+        <div class="cierre-partner">
+          <span class="partner-logo-text">Tresmontes · 2026</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <!-- Engine -->
+  <script src="../../shared/js/core.js"></script>
+  <!-- Animations -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
